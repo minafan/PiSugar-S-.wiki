@@ -5,7 +5,6 @@ PiSugar S Plus is the same as PiSugar 2 pro for Raspberry Pi 2/3A/3B/3B+/4B. But
 ![](https://sm.ms/image/8RmqKXl9TSYEwtd)
 
 **Hardware SPECS**
-
 ***
 * PowerIC: Injoince IP5312
 * Type-c: charging port, with E-mark support
