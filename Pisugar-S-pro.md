@@ -27,6 +27,16 @@ PiSugar S Plus is the same as PiSugar 2 pro for Raspberry Pi 2/3A/3B/3B+/4B. But
 1. Tighten the four screws (M2.5) from the pi-side
 1. Turn on the power switch and enjoy!
 
+********************Jumper********************
+***
+********Connect the jumper cap********
+* Turn on the external power supply: SCL pin is low level.If the Raspberry Pi is turned off, the system will wake up. If the Raspberry Pi is turned on, the external power supply can be obtained by detecting the level. Since SCL is low during the existence of external power supply, I2C communication cannot be used.
+* External power supply is not connected: SCL pin is high. If you press the button, the SCL pin can be triggered to low level. If the Raspberry Pi is in the shutdown state, the system will wake up.
+
+********Do not connect the jumper cap********
+Whether the external power supply is connected or not does not affect the SCL pin.
+Pressing the button will trigger SCL to low level, and if the Raspberry Pi is off, it will wake up the system. If the Raspberry Pi is turned on, it can be used as a custom button. Because SCL is not continuously pulled down, I2C functions normally.
+
 ********************Charging (Same as PiSugar2)********************
 ***
 Please use PiSugar's type-c or micro USB port for charging. 
