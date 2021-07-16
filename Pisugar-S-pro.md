@@ -43,6 +43,7 @@ Pressing the button will trigger SCL to low level, and if the Raspberry Pi is of
 Please use PiSugar's type-c or micro USB port for charging. 
 
 ********************Notice********************
+***
 Pisugar S pro use I2C SCL gpio to startup the RaspberryPi system, so the automatic startup function and the custom button cannot be used together with I2C communication
 
 ********************Documents********************
