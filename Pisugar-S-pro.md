@@ -1,6 +1,6 @@
 ![1626444088_1_.jpg](https://i.loli.net/2021/07/17/J9rpKcwdjoPXugZ.png)
 
-We have always wanted to make a real UPS, which is why we launched PiSugar S Plus.
+We have always wanted to make a real UPS, So PiSugar S Plus was launched.
 
 PiSugar S Plus is the same as PiSugar 2 pro for Raspberry Pi 2/3A/3B/3B+/4B. But the function is less and simple than PiSugar 2 pro.
 ![](https://sm.ms/image/8RmqKXl9TSYEwtd)
