@@ -10,13 +10,13 @@ PiSugar S Plus is the same as PiSugar 2 pro for Raspberry Pi 2/3A/3B/3B+/4B. But
 * Type-c: charging port, with E-mark support
 * MicroUSB: charging port
 * PH2.0 Battery Plug
-* Power Switch & Turbo Switch
+* Programable Tap Button 
 ![](https://i.loli.net/2021/06/18/fMsuxLTrcWO4Bto.jpg)
 
 # Features
 * Simple Installation: PiSugar style, power from the back!
 * Battery Plug: You can switch lithium battery by your own
-* 3A Battery Output (Max 6A in Turbo Mode): meet the requirement of rpi 4B and more power consuming scenarios
+* 3A Battery Output: meet the requirement of rpi 4B and more power consuming scenarios
 * GPIO button: It can trigger the device to turn on when it is turned off, and it can be used as a custom button after turning on (when the automatic power-on function is turned off)
 
 # Hardware Installation
@@ -51,6 +51,12 @@ PiSugar S Plus is the same as PiSugar 2 pro for Raspberry Pi 2/3A/3B/3B+/4B. But
 |     Custom button                                                                      |     Not Support              |     Support***               |     Support***               |     Support                  |     Support                  |
 |     Button to turn on                                                                  |     Support                  |     Support                  |     Support                  |     Not Support              |     Not Support              |
 |     Button to shut down                                                                |     Support                  |     Support***               |     Support***               |     Support                  |     Support                  |
+
+*: Only supported when the automatic power-on function is turned on
+
+**: Two independent power supplies are required
+
+***: Refer to github function description
 
 # Charging (Same as PiSugar2)
 Please use PiSugar's type-c or micro USB port for charging. 
